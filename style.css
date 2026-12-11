@@ -107,3 +107,8 @@ ul{
 .ext-link:hover{
     text-decoration: underline;
 }
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
